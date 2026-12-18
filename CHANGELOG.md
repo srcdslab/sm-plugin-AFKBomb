@@ -1,5 +1,11 @@
 ## Release Notes
 
+## [1.5.2-srcdslab]
+
+### Changed
+
+- CI: releases go through the shared `srcdslab/ci-workflows` release workflow (the old tag job could leave the `latest` release missing or broken), and the plugin is also built with the newest SourceMod snapshot.
+
 ## [1.5.1-srcdslab]
 
 ### Changed

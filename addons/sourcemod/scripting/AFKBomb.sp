@@ -27,7 +27,7 @@
 #include <sdktools>
 #include <cstrike>
 
-#define PLUGIN_VERSION "1.5.1-srcdslab"
+#define PLUGIN_VERSION "1.5.2-srcdslab"
 
 public Plugin myinfo =
 {
